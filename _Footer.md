@@ -1,1 +1,1 @@
-JobTracker v1.0 beta 1 · © 2026 Trevor Smith · [Beta test licence](https://github.com/tjsuk/JobTracker-beta/blob/main/LICENSE) · [Report a problem](https://github.com/tjsuk/JobTracker-beta/issues/new/choose)
+JobTracker v1.0 beta 1 · © 2026 Trevor Smith · [Beta test licence](https://github.com/tjsuk/JobTracker-beta/blob/HEAD/LICENSE) · [Report a problem](https://github.com/tjsuk/JobTracker-beta/issues/new/choose)

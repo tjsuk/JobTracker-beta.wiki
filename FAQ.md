@@ -2,7 +2,7 @@
 
 **Is JobTracker free?**
 Yes, the beta is free to use for your own job search and for testing, under the
-[beta test licence](https://github.com/tjsuk/JobTracker-beta/blob/main/LICENSE). Only the optional
+[beta test licence](https://github.com/tjsuk/JobTracker-beta/blob/HEAD/LICENSE). Only the optional
 online AIs (Claude, ChatGPT) cost money, paid to their makers.
 
 **Where is my data? Does anyone else see it?**
