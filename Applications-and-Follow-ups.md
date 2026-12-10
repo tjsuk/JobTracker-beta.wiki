@@ -1,0 +1,71 @@
+# Applications and follow-ups
+
+## Statuses
+
+Each application moves through **Saved → Applied → Screening → Interviewing → Offer → Accepted**,
+or ends as **Rejected**, **Withdrawn** or **Ghosted** (no reply).
+
+The quick way to move one along is **Update status** on its page: choose the new status, set the
+next follow-up date if you want one, and click **Update**. The change is added to its activity
+timeline. The first time it moves to *Applied*, today's date is recorded as the date applied.
+
+## The application page
+
+Click a job title anywhere to open it:
+
+- **View posting ↗**, **Edit** and **Delete** (deleting asks first, and lets you keep or delete its
+  documents).
+- **Progress:** a stepper showing how far it got. A closed application shows a red cross at the
+  stage where it stopped.
+- **Details**, your notes, **Correspondence**, **Resume match** and the job description.
+- **Chance of an offer** (see below) and a **Follow-up reminder** for your calendar.
+- **Documents:** upload a CV, cover letter or any file, or **Write a cover letter** (with AI help
+  if you've set it up).
+- **Activity:** a timeline of notes and changes. Type a note and click **Add note**.
+
+## The applications list
+
+**Applications** shows every application in a table:
+
+- **Search** by job title, company or location, as you type.
+- **Filter** by status, **sort** by last updated, date applied, follow-up date, company or status,
+  and tick **Active only** to hide closed applications.
+- **Progress** bar and **Chance** of an offer for each.
+- Overdue follow-up dates are shown in **red**.
+- A **rejected** application's whole row is in **red**: here, on the dashboard and on its company's
+  page.
+
+## Chance of an offer
+
+Each application shows an estimated percentage (*Low*, *Fair*, *Good* or *Strong*). Click **why?**
+to see how it was worked out. It starts from the stage you've reached, then goes up or down with:
+
+- the emails you've added under **Correspondence**: an interview invitation or an encouraging reply
+  raises it, a delay lowers it, an offer raises it to 90%, and a rejection drops it to 2%;
+- how long since you last heard (more than 3 or 6 weeks without a reply lowers it, and suggests
+  *Ghosted*);
+- whether you've followed up, and your latest CV match score.
+
+It's a rule of thumb to help you prioritise, not a prediction. The more correspondence you add, the
+better it gets. When the latest message suggests a new status, a button offers to apply it.
+
+## Correspondence
+
+Paste in emails you receive (and write replies, with templates or AI help). JobTracker reads them
+for offers, interview invitations, delays and rejections, which feed the chance of an offer.
+
+## Calendar reminders
+
+The **Follow-up reminder** card adds a 30-minute reminder to your calendar. Choose the date and
+time, then:
+
+- **Outlook / Apple Calendar (.ics)**: downloads a calendar file; open it to add the event. It
+  includes a pop-up reminder 15 minutes before.
+- **Google Calendar ↗**, **Outlook.com ↗** or **Microsoft 365 ↗**: opens a new event already filled
+  in. Click *Save*.
+
+## Companies and documents
+
+**Companies** lists each company with its applications and documents. **Documents** lists every
+uploaded file and cover letter, which you can view, download, edit or replace. Files must be under
+50 MB.
