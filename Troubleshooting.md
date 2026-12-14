@@ -12,7 +12,9 @@ See the macOS steps in [Installing and starting](Installing-and-Starting#macos).
 JobTracker isn't running (check that its window is still open), or it moved to another port because
 another program is using 5080. Start JobTracker again: it opens the address it's really on. To go
 back to 5080 once the other program has stopped, stop JobTracker, delete `port.json` from the
-[data folder](Your-Data-and-Backups#where-your-data-is) and start it again.
+[data folder](Your-Data-and-Backups#where-your-data-is) and start it again. **Settings → About** and
+the bottom of every page show the port JobTracker is on, and an administrator can choose a port
+there ([Choosing the port](Installing-and-Starting#choosing-the-port)).
 
 **A different program opens at localhost:5080.**
 Another program is using port 5080, so JobTracker moved to a free port such as 5081. Start

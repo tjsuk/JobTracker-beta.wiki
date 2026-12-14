@@ -5,7 +5,7 @@ every application, the companies, your CVs, emails and follow-ups. It estimates 
 offer, checks how well your CV matches each job, makes ATS-friendly CVs, and can use an AI
 assistant if you choose. Your data stays in your own database. Nothing is sent to the author.
 
-> **Current version: v1.0 beta 1** (`1.0.0-beta.1`). It's a beta: nearly finished, but not the full
+> **Current version: v1.0 beta 2** (`1.0.0-beta.2`). It's a beta: nearly finished, but not the full
 > release yet. Please back up now and then, and [report anything that goes wrong](Reporting-Bugs).
 
 **[⬇ Download JobTracker](https://github.com/tjsuk/JobTracker-beta/releases)**

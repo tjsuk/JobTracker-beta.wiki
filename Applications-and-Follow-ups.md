@@ -9,6 +9,21 @@ The quick way to move one along is **Update status** on its page: choose the new
 next follow-up date if you want one, and click **Update**. The change is added to its activity
 timeline. The first time it moves to *Applied*, today's date is recorded as the date applied.
 
+## When an application is rejected
+
+Mark it as **Rejected** with **Update status**, on the **Edit** page, or by saving the rejection
+email under **Correspondence**. JobTracker then:
+
+- **removes its follow-up**, because there's nothing left to chase, and records the date it was
+  rejected;
+- shows a reminder to **delete anything you added to your calendar** for this job, such as
+  follow-ups, interviews or calls. JobTracker can't change your calendar itself;
+- adds a **Feedback** box, where you can note why you were turned down and what you'd do
+  differently next time (click **Save feedback**). It's kept if you change the status later;
+- offers **Ask for feedback**, a ready-made email asking the employer for feedback.
+
+*Withdrawn* and *Ghosted* applications keep their follow-ups, in case you still want to chase them.
+
 ## The application page
 
 Click a job title anywhere to open it:
