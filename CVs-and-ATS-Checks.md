@@ -2,7 +2,7 @@
 
 ## Importing your CV
 
-1. Go to **Resumes → Import your CV** and choose a Word (**.docx**), **PDF** or text (**.txt**)
+1. Go to **CVs & documents → Resumes (CVs) → Import your CV** and choose a Word (**.docx**), **PDF** or text (**.txt**)
    file. Save an old Word **.doc** as .docx first. A scanned PDF (a picture of text) can't be read.
 2. Optionally tick **✨ Use AI to read it** (if the [AI assistant](AI-Assistant) is set up).
    Otherwise the built-in reader is used, which works offline.
