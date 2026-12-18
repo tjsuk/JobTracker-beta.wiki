@@ -21,14 +21,31 @@ an online AI only if you set one up.
 
 It's a beta, so back up now and then:
 
-- **Easiest:** **Settings → Database → Delete this database… → ⬇ Download a backup copy first**.
-  It downloads a zip with both database files while JobTracker runs. **Nothing is deleted** unless
-  you then type `DATABASE` and confirm. **Cancel** closes it.
+- **Easiest (any database):** **Settings → Database → ⬇ Download a backup**. It downloads one
+  `.zip` with all the job data: applications, companies, interviews, offers, CVs, documents, emails
+  and notes. (Sign-in accounts are kept separately and aren't in it.)
+- **A SQLite file, with the accounts too:** **Settings → Database → Delete this database… → ⬇
+  Download a backup copy first** downloads a zip with both database files. **Nothing is deleted**
+  unless you then type `DATABASE` and confirm. **Cancel** closes it.
 - **Or:** stop JobTracker and copy the whole data folder somewhere safe.
 - **On a database server:** use the server's own backup tools on **both** databases (`JobTracker`
   and `JobTracker_Accounts`).
 
 Keep your own copies of your CV files too.
+
+## Importing a backup
+
+**Settings → Database → Import a backup** takes a backup `.zip` (either kind above) or a JobTracker
+`.db` file, from this or any other computer, and from any kind of database. It shows what the
+backup holds before anything changes:
+
+- **If your database is empty,** click **Import** and the backup is imported as it is.
+- **If your database already has data,** click **Append to my existing data**. The backup's records
+  are added alongside yours. Nothing of yours is changed or deleted, and anything already there
+  (the same company, application, document or CV) is skipped, so nothing is duplicated.
+- **Cancel** leaves everything as it was.
+
+If anything goes wrong part-way, nothing is imported.
 
 ## Moving to SQL Server, PostgreSQL or MySQL
 

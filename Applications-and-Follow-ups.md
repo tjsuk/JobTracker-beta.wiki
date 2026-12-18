@@ -2,7 +2,8 @@
 
 ## Statuses
 
-Each application moves through **Saved → Applied → Screening → Interviewing → Offer → Accepted**,
+Each application moves through **Saved → Applied → Screening → Interview Stage 1 → Interview
+Stage 2 → Interview Stage 3 → Offer → Accepted**,
 or ends as **Rejected**, **Withdrawn** or **Ghosted** (no reply).
 
 The quick way to move one along is **Update status** on its page: choose the new status, set the
@@ -24,6 +25,18 @@ email under **Correspondence**. JobTracker then:
 
 *Withdrawn* and *Ghosted* applications keep their follow-ups, in case you still want to chase them.
 
+### Interview stages
+
+There are three interview stages, one for each round: **Interview Stage 1** for the first
+interview, then **Interview Stage 2** and **Interview Stage 3**. Move an application on with
+**Update status** after each round. When you save an interview invitation under
+**Correspondence**, JobTracker offers to move the application to Interview Stage 1; it can't tell
+which round a later invitation is for, so you choose stages 2 and 3 yourself. Each later stage
+raises the chance of an offer a little more.
+
+If you used a beta before 2.1, applications that were at *Interviewing* are now at Interview
+Stage 1.
+
 ## The application page
 
 Click a job title anywhere to open it:
@@ -40,7 +53,7 @@ Click a job title anywhere to open it:
 
 ## The applications list
 
-**Applications** shows every application in a table:
+**Applications → All applications** shows every application in a table:
 
 - **Search** by job title, company or location, as you type.
 - **Filter** by status, **sort** by last updated, date applied, follow-up date, company or status,
@@ -69,6 +82,14 @@ better it gets. When the latest message suggests a new status, a button offers t
 Paste in emails you receive (and write replies, with templates or AI help). JobTracker reads them
 for offers, interview invitations, delays and rejections, which feed the chance of an offer.
 
+## Marking a follow-up as done
+
+Once you've followed up (sent the email, made the call), click **✓ Done**. It's on each row of the
+dashboard's **Follow-ups due**, and on the application's own page under **Update status**. The
+follow-up then stops showing as due or overdue, leaves your calendar feed, and the application's
+timeline records *"Follow-up done (it was due on …)"*. Clicked the wrong one? **Undo** in the green
+message puts it back. To plan the next follow-up, set a new *Next follow-up* date.
+
 ## Calendar reminders
 
 The **Follow-up reminder** card adds a 30-minute reminder to your calendar. Choose the date and
@@ -81,6 +102,7 @@ time, then:
 
 ## Companies and documents
 
-**Companies** lists each company with its applications and documents. **Documents** lists every
+**Applications → Companies** lists each company with its applications and documents.
+**CVs & documents → Documents and cover letters** lists every
 uploaded file and cover letter, which you can view, download, edit or replace. Files must be under
 50 MB.

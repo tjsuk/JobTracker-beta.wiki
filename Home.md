@@ -5,7 +5,7 @@ every application, the companies, your CVs, emails and follow-ups. It estimates 
 offer, checks how well your CV matches each job, makes ATS-friendly CVs, and can use an AI
 assistant if you choose. Your data stays in your own database. Nothing is sent to the author.
 
-> **Current version: v1.0 beta 2** (`1.0.0-beta.2`). It's a beta: nearly finished, but not the full
+> **Current version: v1.0 beta 2.1.1** (`1.0.0-beta.2.1.1`). It's a beta: nearly finished, but not the full
 > release yet. Please back up now and then, and [report anything that goes wrong](Reporting-Bugs).
 
 **[⬇ Download JobTracker](https://github.com/tjsuk/JobTracker-beta/releases)**
@@ -22,6 +22,10 @@ assistant if you choose. Your data stays in your own database. Nothing is sent t
 
 - [Applications and follow-ups](Applications-and-Follow-ups): statuses, progress, the chance of an
   offer, notes, documents, cover letters and calendar reminders.
+- [Interviews, offers and reports](Interviews-Offers-and-Reports): prepare for each interview,
+  compare offers side by side, and see your response rate and weekly progress.
+- [Calendar feed and email inbox](Calendar-and-Email): keep your calendar up to date by itself, and
+  have employers' replies logged automatically.
 - [CVs and ATS checks](CVs-and-ATS-Checks): import your CV, check it, download an ATS-friendly
   Word version, and match and tailor it for each job.
 - [Finding jobs](Finding-Jobs): search the job sites, with ranked results inside JobTracker.

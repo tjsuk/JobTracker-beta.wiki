@@ -9,10 +9,10 @@ newest release, open **Assets**:
 
 | Your computer | Download |
 |---|---|
-| **Windows** 10 or 11 (64-bit) | `JobTracker-1.0.0-beta.2-win-x64.zip` |
-| **Mac with Apple silicon** (M1 or later), macOS 12 or later | `JobTracker-1.0.0-beta.2-osx-arm64.tar.gz` |
-| **Mac with Intel**, macOS 12 or later | `JobTracker-1.0.0-beta.2-osx-x64.tar.gz` |
-| **Linux** (64-bit, e.g. Ubuntu 22.04 or later) | `JobTracker-1.0.0-beta.2-linux-x64.tar.gz` |
+| **Windows** 10 or 11 (64-bit) | `JobTracker-1.0.0-beta.2.1.1-win-x64.zip` |
+| **Mac with Apple silicon** (M1 or later), macOS 12 or later | `JobTracker-1.0.0-beta.2.1.1-osx-arm64.tar.gz` |
+| **Mac with Intel**, macOS 12 or later | `JobTracker-1.0.0-beta.2.1.1-osx-x64.tar.gz` |
+| **Linux** (64-bit, e.g. Ubuntu 22.04 or later) | `JobTracker-1.0.0-beta.2.1.1-linux-x64.tar.gz` |
 
 Not sure which Mac you have? Apple menu → **About This Mac**. "Chip: Apple M…" means Apple silicon;
 "Processor: Intel" means Intel.
@@ -25,7 +25,7 @@ notes on the Releases page.
 
 1. Right-click the downloaded `.zip` → **Extract All…**, and choose a folder you'll keep, for
    example `Documents\JobTracker`.
-2. Open that folder, then the `JobTracker-1.0.0-beta.2-win-x64` folder inside it, and double-click
+2. Open that folder, then the `JobTracker-1.0.0-beta.2.1.1-win-x64` folder inside it, and double-click
    **Start JobTracker**.
 3. Windows may say **"Windows protected your PC"**, because this beta isn't signed yet. Click
    **More info** → **Run anyway**. It only asks once.
@@ -43,7 +43,7 @@ notes on the Releases page.
    For example:
 
    ```bash
-   xattr -dr com.apple.quarantine ~/Documents/JobTracker-1.0.0-beta.2-osx-arm64
+   xattr -dr com.apple.quarantine ~/Documents/JobTracker-1.0.0-beta.2.1.1-osx-arm64
    ```
 
    Or: double-click **Start JobTracker.command**, click **Done** at the warning, then go to
@@ -55,12 +55,12 @@ notes on the Releases page.
 
 ## Linux
 
-The download unpacks into a folder called `JobTracker-1.0.0-beta.2-linux-x64`. From the folder you
+The download unpacks into a folder called `JobTracker-1.0.0-beta.2.1.1-linux-x64`. From the folder you
 downloaded it to (usually `~/Downloads`):
 
 ```bash
-tar -xzf JobTracker-1.0.0-beta.2-linux-x64.tar.gz -C ~
-~/JobTracker-1.0.0-beta.2-linux-x64/start-jobtracker.sh
+tar -xzf JobTracker-1.0.0-beta.2.1.1-linux-x64.tar.gz -C ~
+~/JobTracker-1.0.0-beta.2.1.1-linux-x64/start-jobtracker.sh
 ```
 
 Your browser opens JobTracker. Press **Ctrl+C** in the terminal to stop it.
@@ -75,7 +75,7 @@ it, and opens that address instead. Bookmark the address your browser shows.
 
 - **Settings → About → Address**, for example `http://localhost:5081 (port 5081)`, says why if it
   moved off a busy port;
-- the bottom of every page shows it, for example `JobTracker v1.0 beta 2 · port 5081`;
+- the bottom of every page shows it, for example `JobTracker v1.0 beta 2.1.1 · port 5081`;
 - JobTracker's window (or Terminal) shows `JobTracker is running at http://localhost:5081` when it
   starts. On Windows, the minimised JobTracker window's title shows the address too.
 

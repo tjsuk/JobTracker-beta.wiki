@@ -89,6 +89,28 @@ card, Local AI is slow.
 **The test email fails.**
 See [Email setup](Email-Setup#if-the-test-email-fails).
 
+## Calendar, inbox and backups
+
+**Linking my inbox says the sign-in was refused.**
+Use an **app password**, not your normal password: the form says where to make one for your
+provider. For Gmail, two-step verification must be on first. Some work Microsoft 365 accounts don't
+allow linking at all.
+
+**An employer's email wasn't logged.**
+JobTracker only logs a message when it can tell which application it's about. Fill in the
+application's **contact email**, or the company's **website** (so its email domain is recognised),
+then click **Check now**. Replies from Gmail or other free email addresses are only matched by the
+contact email or the company name in the subject. You can always paste an email in yourself.
+
+**My calendar app doesn't show the feed.**
+Add it as a **subscription**, not a one-off import, and give it a few hours: calendar apps don't
+check often. Google Calendar and Outlook.com can't reach JobTracker on your computer, so use the
+**📅 .ics** links instead.
+
+**Importing a backup says the file isn't a JobTracker backup.**
+Choose a `.zip` from **Download a backup** (or from **Delete this database… → Download a backup
+copy first**), or a JobTracker `.db` file. Nothing was changed.
+
 ## Display
 
 **JobTracker is dark (or light) and I didn't choose it.**

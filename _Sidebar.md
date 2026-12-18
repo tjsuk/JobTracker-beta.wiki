@@ -9,6 +9,8 @@
 
 **Using JobTracker**
 - [Applications and follow-ups](Applications-and-Follow-ups)
+- [Interviews, offers and reports](Interviews-Offers-and-Reports)
+- [Calendar feed and email inbox](Calendar-and-Email)
 - [CVs and ATS checks](CVs-and-ATS-Checks)
 - [Finding jobs](Finding-Jobs)
 - [AI assistant](AI-Assistant)
