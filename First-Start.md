@@ -34,7 +34,7 @@ from the computer it runs on, so nobody else on your network can create it first
 
 - Turn on **two-step sign-in**: **👤 your name → My account** (see
   [Users and security](Users-and-Security)).
-- Import your CV: **Resumes → Import your CV** (see [CVs and ATS checks](CVs-and-ATS-Checks)).
+- Import your CV: **CVs & documents → Resumes (CVs) → Import your CV** (see [CVs and ATS checks](CVs-and-ATS-Checks)).
 - Add your first job: **+ Import job** (see [Importing jobs](Importing-Jobs)).
 
 ## Finding your way around
